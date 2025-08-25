@@ -1,0 +1,14 @@
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\bin\Debug\net8.0\Escola.Console.exe
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\bin\Debug\net8.0\Escola.Console.deps.json
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\bin\Debug\net8.0\Escola.Console.runtimeconfig.json
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\bin\Debug\net8.0\Escola.Console.dll
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\bin\Debug\net8.0\Escola.Console.pdb
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.AssemblyInfoInputs.cache
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.AssemblyInfo.cs
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.csproj.CoreCompileInputs.cache
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.dll
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\refint\Escola.Console.dll
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.pdb
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\Escola.Console.genruntimeconfig.cache
+C:\Users\shilton.santiago\Documents\teste\Escola.Console\obj\Debug\net8.0\ref\Escola.Console.dll
